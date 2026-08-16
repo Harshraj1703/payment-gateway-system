@@ -1,0 +1,6 @@
+# Postgres is hosted on Supabase — only Redis runs locally for idempotency locks.
+services:
+  redis:
+    image: redis:7-alpine
+    ports:
+      - '6379:6379'
